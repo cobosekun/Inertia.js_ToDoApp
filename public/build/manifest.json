@@ -1,0 +1,23 @@
+{
+  "resources/js/Pages/Todos/Index.jsx": {
+    "file": "assets/Index-Dz0vA-Tp.js",
+    "name": "Index",
+    "src": "resources/js/Pages/Todos/Index.jsx",
+    "isDynamicEntry": true,
+    "imports": [
+      "resources/js/app.jsx"
+    ]
+  },
+  "resources/js/app.jsx": {
+    "file": "assets/app-D24jKwNr.js",
+    "name": "app",
+    "src": "resources/js/app.jsx",
+    "isEntry": true,
+    "dynamicImports": [
+      "resources/js/Pages/Todos/Index.jsx"
+    ],
+    "css": [
+      "assets/app-CTPhq6F-.css"
+    ]
+  }
+}
